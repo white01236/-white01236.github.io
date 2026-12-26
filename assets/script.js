@@ -77,7 +77,7 @@
     copyBtn.addEventListener('click', function () {
       var email = copyBtn.getAttribute('data-email') || '';
       function done(ok) {
-        feedback.textContent = ok ? '邮箱已复制：' + email : '复制失败，请手动复制：' + email;
+        feedback.textContent = ok ? '链接已复制：' + email : '复制失败，请手动访问：' + email;
         window.setTimeout(function () { feedback.textContent = ''; }, 4000);
       }
       if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -109,6 +109,36 @@
     }, { rootMargin: '-35% 0px -55% 0px' });
     sections.forEach(function (s) { spy.observe(s); });
   }
+
+  /* Project detail modals */
+  var detailButtons = Array.prototype.slice.call(document.querySelectorAll('.project-detail-btn'));
+  var modals = Array.prototype.slice.call(document.querySelectorAll('.modal'));
+  var lastFocused = null;
+  function openModal(id) {
+    var modal = document.getElementById('modal-' + id);
+    if (!modal) return;
+    lastFocused = document.activeElement;
+    modal.hidden = false;
+    document.body.style.overflow = 'hidden';
+    var closeBtn = modal.querySelector('.modal-close');
+    if (closeBtn) closeBtn.focus();
+  }
+  function closeModals() {
+    modals.forEach(function (m) { m.hidden = true; });
+    document.body.style.overflow = '';
+    if (lastFocused && lastFocused.focus) lastFocused.focus();
+  }
+  detailButtons.forEach(function (btn) {
+    btn.addEventListener('click', function () { openModal(btn.getAttribute('data-project')); });
+  });
+  modals.forEach(function (modal) {
+    modal.querySelectorAll('[data-close]').forEach(function (el) {
+      el.addEventListener('click', closeModals);
+    });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closeModals();
+  });
 
   /* Footer year */
   var yearEl = document.getElementById('year');
