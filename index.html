@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>林屿 · 全栈开发工程师 &amp; 独立创作者</title>
+  <meta name="description" content="林屿的个人主页与作品集：全栈开发、开源项目与设计实践。">
+  <meta name="theme-color" content="#0b0f17">
+  <meta property="og:title" content="林屿 · 个人主页">
+  <meta property="og:description" content="全栈开发工程师 &amp; 独立创作者，专注构建优雅可靠的 Web 产品。">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('site-theme');
+        var theme = saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="返回首页">
+        <span class="brand-mark">LY<span class="brand-dot">.</span></span>
+        <span class="brand-name">林屿</span>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="主导航">
+        <a href="#about" class="nav-link">关于</a>
+        <a href="#skills" class="nav-link">技能</a>
+        <a href="#projects" class="nav-link">项目</a>
+        <a href="#experience" class="nav-link">经历</a>
+        <a href="#contact" class="nav-link">联系</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换明暗主题" title="切换主题">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="primary-nav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="status-pill"><span class="status-dot"></span>开放合作与技术交流</span>
+          <h1>你好，我是 <span class="gradient-text">林屿</span><span class="hero-wave" aria-hidden="true">👋</span></h1>
+          <p class="hero-lead">全栈开发工程师 &amp; 独立创作者。专注把复杂的问题，变成简单、快速、让人愉悦的 Web 产品。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">查看作品 <span aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="#contact">联系我</a>
+          </div>
+          <div class="social-row" aria-label="社交链接">
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.92.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.77.12 3.06.74.81 1.18 1.84 1.18 3.1 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+            </a>
+            <a href="mailto:hello@example.com" aria-label="邮箱">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+            </a>
+            <a href="https://www.zhihu.com/" target="_blank" rel="noopener noreferrer" aria-label="知乎">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.7 3h4.9c.5 0 .9.4.9.9v14.4c0 .5-.4.9-.9.9h-4.9c-.5 0-.9-.4-.9-.9V3.9c0-.5.4-.9.9-.9ZM5 8.5h6.4v11.8H5V8.5Zm7.4-2.2H5V6.4h7.4V6.3ZM15.4 6.3h2.5v10.6h-2.5V6.3ZM2.6 10.1h8.2v1.4H2.6v-1.4Zm0 3h6.6v1.4H2.6v-1.4ZM9.1 3.6h3.7v1.4H9.1V3.6Z"/></svg>
+            </a>
+            <a href="https://juejin.cn/" target="_blank" rel="noopener noreferrer" aria-label="掘金">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15.5 12 4l9 11.5L12 21 3 15.5Z"/><path d="M7.5 14.5 12 17.5l4.5-3"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="visual-card">
+            <div class="visual-card-top">
+              <span class="window-dot"></span><span class="window-dot"></span><span class="window-dot"></span>
+              <span class="window-title">about-me.ts</span>
+            </div>
+            <pre class="code-preview"><code><span class="c-key">const</span> <span class="c-var">developer</span> = {
+  <span class="c-prop">name</span>: <span class="c-str">"林屿"</span>,
+  <span class="c-prop">role</span>: <span class="c-str">"Full-stack Engineer"</span>,
+  <span class="c-prop">focus</span>: [<span class="c-str">"Web"</span>, <span class="c-str">"UX"</span>, <span class="c-str">"Open Source"</span>],
+  <span class="c-prop">coffee</span>: <span class="c-num">∞</span>,
+  <span class="c-prop">available</span>: <span class="c-bool">true</span>
+};
+
+<span class="c-comment">// 用代码把想法变成真实的产品</span>
+<span class="c-key">export default</span> developer;</code></pre>
+            <div class="visual-badges">
+              <span>TypeScript</span><span>React</span><span>Node.js</span><span>Design</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">01 / 关于我</span>
+          <h2>写代码，也在意体验</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>我是一名位于<span class="hl">上海</span>的全栈开发工程师，拥有 <strong>5 年</strong> Web 产品研发经验。喜欢在架构设计与交互细节之间找到平衡，相信好的产品既要稳定可靠，也要让人用起来顺手。</p>
+            <p>工作之外，我维护几个开源小工具，偶尔写技术文章，也乐于和志同道合的人聊产品、设计与独立开发。</p>
+          </div>
+          <div class="stats-grid reveal">
+            <div class="stat"><span class="stat-num">5<span class="stat-unit">年</span></span><span class="stat-label">研发经验</span></div>
+            <div class="stat"><span class="stat-num">20<span class="stat-unit">+</span></span><span class="stat-label">交付项目</span></div>
+            <div class="stat"><span class="stat-num">1.2<span class="stat-unit">k</span></span><span class="stat-label">开源 Star</span></div>
+            <div class="stat"><span class="stat-num">∞</span><span class="stat-label">好奇心</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">02 / 技能栈</span>
+          <h2>趁手的工具</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-icon" data-icon="web">&lt;/&gt;</div>
+            <h3>前端开发</h3>
+            <p>组件化架构、响应式布局与动效实现</p>
+            <ul class="tag-list"><li>TypeScript</li><li>React</li><li>Vue</li><li>CSS / Tailwind</li><li>Vite</li></ul>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-icon" data-icon="server">{ }</div>
+            <h3>后端与数据</h3>
+            <p>API 设计、服务治理与数据建模</p>
+            <ul class="tag-list"><li>Node.js</li><li>Python</li><li>PostgreSQL</li><li>Redis</li><li>REST / GraphQL</li></ul>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-icon" data-icon="cloud">☁</div>
+            <h3>工程与部署</h3>
+            <p>自动化流程、可观测性与云端交付</p>
+            <ul class="tag-list"><li>Git / GitHub Actions</li><li>Docker</li><li>Nginx</li><li>Linux</li><li>CI/CD</li></ul>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-icon" data-icon="design">✦</div>
+            <h3>设计与协作</h3>
+            <p>从原型到落地，兼顾美学与可用性</p>
+            <ul class="tag-list"><li>Figma</li><li>设计系统</li><li>无障碍</li><li>技术写作</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head section-head-row reveal">
+          <div>
+            <span class="section-kicker">03 / 精选项目</span>
+            <h2>最近在做的一些东西</h2>
+          </div>
+          <div class="filter-bar" role="group" aria-label="项目筛选">
+            <button class="filter-btn is-active" type="button" data-filter="all">全部</button>
+            <button class="filter-btn" type="button" data-filter="web">Web 应用</button>
+            <button class="filter-btn" type="button" data-filter="opensource">开源</button>
+            <button class="filter-btn" type="button" data-filter="tool">效率工具</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <article class="project-card reveal" data-category="web">
+            <div class="project-cover cover-1"><span class="cover-label">Web App</span><span class="cover-glyph">◈</span></div>
+            <div class="project-body">
+              <div class="project-meta"><span>2026</span><span>TypeScript · React</span></div>
+              <h3>Flowboard 协作看板</h3>
+              <p>面向小团队轻量协作的实时看板，支持拖拽排序、评论与历史回溯，首屏加载控制在 1 秒内。</p>
+              <div class="project-links">
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">源码 →</a>
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">在线演示 →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="opensource">
+            <div class="project-cover cover-2"><span class="cover-label">Open Source</span><span class="cover-glyph">★</span></div>
+            <div class="project-body">
+              <div class="project-meta"><span>2025</span><span>Node.js · MIT</span></div>
+              <h3>tiny-i18n</h3>
+              <p>不到 2KB 的国际化工具库，零依赖、类型友好，支持按路由懒加载语言包与复数规则。</p>
+              <div class="project-links">
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub →</a>
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">文档 →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="tool">
+            <div class="project-cover cover-3"><span class="cover-label">CLI Tool</span><span class="cover-glyph">⌘</span></div>
+            <div class="project-body">
+              <div class="project-meta"><span>2025</span><span>Python · CLI</span></div>
+              <h3>snapnote</h3>
+              <p>命令行速记工具，随手记下想法并自动打标签、生成 Markdown 归档，支持全文检索。</p>
+              <div class="project-links">
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">源码 →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="web">
+            <div class="project-cover cover-4"><span class="cover-label">Web App</span><span class="cover-glyph">❖</span></div>
+            <div class="project-body">
+              <div class="project-meta"><span>2024</span><span>Vue · D3.js</span></div>
+              <h3>数据观测台</h3>
+              <p>为运营团队搭建的可视化面板，整合多数据源，支持自定义指标、阈值告警与一键导出报表。</p>
+              <div class="project-links">
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">案例说明 →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">04 / 经历</span>
+          <h2>一路走来</h2>
+        </div>
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <span class="timeline-date">2023 — 至今</span>
+            <div class="timeline-content">
+              <h3>高级前端工程师 · 星河科技</h3>
+              <p>主导核心 SaaS 产品的前端架构升级与组件库建设，带动团队建立自动化测试与发布流程。</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-date">2021 — 2023</span>
+            <div class="timeline-content">
+              <h3>全栈开发工程师 · 云野工作室</h3>
+              <p>独立负责从需求到上线的多个 Web 项目，覆盖前端界面、Node.js 服务与数据库设计。</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-date">2019 — 2021</span>
+            <div class="timeline-content">
+              <h3>前端开发工程师 · 起点互动</h3>
+              <p>参与营销活动与内容平台开发，打磨移动端适配、性能优化与交互体验。</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <span class="section-kicker">05 / 联系我</span>
+          <h2>有想法？一起聊聊</h2>
+          <p>无论是项目合作、技术交流，还是单纯打个招呼，都欢迎给我发邮件。通常会在 1–2 个工作日内回复。</p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:hello@example.com">发送邮件 <span aria-hidden="true">↗</span></a>
+            <button class="btn btn-ghost" type="button" id="copy-email" data-email="hello@example.com">复制邮箱</button>
+          </div>
+          <p class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> 林屿 · 用 GitHub Pages 构建</span>
+      <a href="#top">回到顶部 ↑</a>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
