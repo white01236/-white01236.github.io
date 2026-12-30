@@ -157,14 +157,15 @@
         <div class="section-head section-head-row reveal">
           <div>
             <span class="section-kicker">03 / 项目作品</span>
-            <h2>正在从零构建的三个项目</h2>
-            <p class="section-sub">三个项目均已开源并可在本地运行；点击卡片查看详情，或通过 GitHub 仓库查看源码与 README。</p>
+            <h2>正在从零构建的四个项目</h2>
+            <p class="section-sub">前三个项目构成「学 → 查 → 做」主线，DevTrack 负责记录每日更新与设计技术总结；均已开源并可在本地运行。</p>
           </div>
           <div class="filter-bar" role="group" aria-label="项目筛选">
             <button class="filter-btn is-active" type="button" data-filter="all">全部</button>
             <button class="filter-btn" type="button" data-filter="web">学习平台</button>
             <button class="filter-btn" type="button" data-filter="opensource">知识智能体</button>
             <button class="filter-btn" type="button" data-filter="tool">工具箱</button>
+            <button class="filter-btn" type="button" data-filter="tracker">进度追踪</button>
           </div>
         </div>
 
@@ -216,13 +217,28 @@
               </div>
             </div>
           </article>
+
+          <article class="project-card reveal" data-category="tracker">
+            <div class="project-cover cover-4"><span class="cover-label">每日更新中</span><span class="cover-glyph">▤</span></div>
+            <div class="project-body">
+              <div class="project-meta"><span>Project 04</span><span>Python · JSON · CLI · Web</span></div>
+              <h3>项目及技术更新进度追踪台</h3>
+              <p>为三个项目的长期迭代而建：每日更新计划与未完成任务继承、更新日志、设计决策、技术总结、里程碑，一键导出日报 / 周报 / 设计技术总结汇编。</p>
+              <div class="project-links">
+                <a href="https://white01236.github.io/devtrack/" target="_blank" rel="noopener">GitHub 网站 ↗</a>
+                <a href="https://github.com/white01236/devtrack" target="_blank" rel="noopener">GitHub 源码 ↗</a>
+                <a href="https://github.com/white01236/devtrack#readme" target="_blank" rel="noopener">运行说明 ↗</a>
+                <button class="project-detail-btn" type="button" data-project="devtrack">查看方案详情 →</button>
+              </div>
+            </div>
+          </article>
         </div>
 
         <div class="ecosystem reveal" id="ecosystem">
           <div class="ecosystem-head">
-            <span class="section-kicker">三个项目，一条主线</span>
+            <span class="section-kicker">四个项目，一条主线</span>
             <h3>遥感 × CV × 智能体的闭环</h3>
-            <p>从算法练习到知识沉淀，再到工具自动编排：三个仓库各自独立可运行、均已发布在线版，又围绕同一方向逐层递进。</p>
+            <p>从算法练习到知识沉淀，再到工具自动编排，由 DevTrack 记录每日更新与技术复盘：四个仓库各自独立可运行，又围绕同一方向逐层递进。</p>
           </div>
           <div class="ecosystem-flow">
             <a class="eco-node" href="https://github.com/white01236/codeloom" target="_blank" rel="noopener">
@@ -230,17 +246,20 @@
               <strong>CodeLoom</strong>
               <span>10 道分阶题库 · 三语言在线判题 · 渐进提示与错题本</span>
             </a>
-            <span class="eco-arrow" aria-hidden="true">→</span>
             <a class="eco-node" href="https://github.com/white01236/geokb" target="_blank" rel="noopener">
               <span class="eco-step">02 · 查</span>
               <strong>GeoKB</strong>
               <span>文献与笔记导入 · 混合检索 · 引用溯源问答与影像分析</span>
             </a>
-            <span class="eco-arrow" aria-hidden="true">→</span>
             <a class="eco-node" href="https://github.com/white01236/geotoolbox" target="_blank" rel="noopener">
               <span class="eco-step">03 · 做</span>
               <strong>GeoPipe</strong>
               <span>14 个遥感/CV 算子 · C++ 内核 · 自然语言流水线编排</span>
+            </a>
+            <a class="eco-node" href="https://github.com/white01236/devtrack" target="_blank" rel="noopener">
+              <span class="eco-step">04 · 记</span>
+              <strong>DevTrack</strong>
+              <span>每日计划与日志 · 设计决策 · 技术总结与报告导出</span>
             </a>
           </div>
         </div>
@@ -304,6 +323,7 @@
         <a href="https://github.com/white01236/codeloom" target="_blank" rel="noopener">CodeLoom · 编程学习平台</a>
         <a href="https://github.com/white01236/geokb" target="_blank" rel="noopener">GeoKB · 知识库智能体</a>
         <a href="https://github.com/white01236/geotoolbox" target="_blank" rel="noopener">GeoPipe · 工具箱与编排</a>
+        <a href="https://github.com/white01236/devtrack" target="_blank" rel="noopener">DevTrack · 进度追踪台</a>
       </div>
       <div class="footer-inner">
         <span>© <span id="year">2026</span> white01236 · 思考，行动和改变 · 用 GitHub Pages 构建</span>
@@ -388,6 +408,32 @@
         <li>与 GeoKB 联动，按知识库结论自动推荐处理流水线</li>
       </ol>
       <div class="project-links"><a class="live-link" href="https://geopipe-toolbox.app.workbuddy.host/?sharecode=M4HNK2TNBN" target="_blank" rel="noopener">https://geopipe-toolbox.app.workbuddy.host/?sharecode=M4HNK2TNBN ↗</a><a href="https://white01236.github.io/geotoolbox/" target="_blank" rel="noopener">GitHub 网站 ↗</a><a href="https://github.com/white01236/geotoolbox" target="_blank" rel="noopener">GitHub 源码与运行说明 ↗</a><a href="#ecosystem" data-close>查看项目联动 ↓</a></div>
+    </div>
+  </div>
+
+  <div class="modal" id="modal-devtrack" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="title-devtrack">
+      <button class="modal-close" type="button" data-close aria-label="关闭">×</button>
+      <span class="section-kicker">Project 04 · 每日更新中</span>
+      <h3 id="title-devtrack">项目及技术更新进度追踪台 · DevTrack</h3>
+      <p class="modal-lead">为 CodeLoom / GeoKB / GeoPipe 的长期迭代设计的工程化追踪台：把每日计划、完成日志、架构决策与技术总结沉淀为可追溯的资产。</p>
+      <h4>已落地功能</h4>
+      <ul class="modal-list">
+        <li><strong>每日更新计划</strong>：按日期管理三项目任务，自动继承上次未完成项并按路线模板补充建议（幂等生成）</li>
+        <li><strong>更新日志</strong>：记录完成内容、遇到的问题、解决方案、耗时、提交哈希与验证依据，可关联计划项一键跳转</li>
+        <li><strong>设计 / 技术总结</strong>：决策—理由—权衡三段式设计笔记，带验证方式的技术要点卡片</li>
+        <li><strong>仪表盘与报告</strong>：KPI、14 天活跃条、连续更新天数、里程碑，一键导出日报 / 周报 / 设计技术总结汇编与 JSON 备份</li>
+      </ul>
+      <h4>技术选型</h4>
+      <ul class="tag-list modal-tags"><li>Python 3.10+ 标准库</li><li>原子 JSON 持久化</li><li>原生 HTML / CSS / JS</li><li>CLI 命令行</li><li>unittest</li></ul>
+      <h4>下一步</h4>
+      <ol class="modal-list modal-steps">
+        <li>接入三项目真实 Git 提交与测试状态，自动校验日志中的提交哈希</li>
+        <li>增加每周复盘提醒与计划完成率趋势图</li>
+        <li>支持从技术总结一键生成简历项目经历与答辩讲稿</li>
+      </ol>
+      <div class="project-links"><a href="https://white01236.github.io/devtrack/" target="_blank" rel="noopener">GitHub 网站 ↗</a><a href="https://github.com/white01236/devtrack" target="_blank" rel="noopener">GitHub 源码与运行说明 ↗</a><a href="#ecosystem" data-close>查看项目联动 ↓</a></div>
     </div>
   </div>
 
