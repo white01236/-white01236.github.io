@@ -29,7 +29,15 @@ python -m http.server 8000
 | 配色与字体 | `assets/styles.css` 顶部 `:root` 与 `[data-theme="light"]` | 主色、圆角、容器宽度 |
 | 站点图标 | `assets/favicon.svg` | 字母 `W` 或自定义图案 |
 
-项目筛选按钮对应 `data-category`：`web`（编程学习平台）、`opensource`（个人知识库智能体）、`tool`（小型工具箱与智能体）。详情弹窗通过 `data-project` 与 `modal-<id>` 匹配。三个项目目前为在研 / 规划方案，落地后可在对应卡片的 `.project-links` 中补充仓库与演示链接。
+项目筛选按钮对应 `data-category`：`web`（编程学习平台）、`opensource`（个人知识库智能体）、`tool`（小型工具箱与智能体）。详情弹窗通过 `data-project` 与 `modal-<id>` 匹配。
+
+三个项目均为在研原型，已分别开源为独立仓库并挂在项目卡片与详情弹窗中：
+
+| 项目 | 仓库 | 说明 |
+| --- | --- | --- |
+| 编程学习平台 CodeLoom | https://github.com/white01236/codeloom | 分阶题库、在线判题、渐进提示、错题本 |
+| 个人知识库智能体 GeoKB | https://github.com/white01236/geokb | 混合检索、引用溯源问答、遥感影像 CV 分析、综述草稿 |
+| 工具箱与编排智能体 GeoPipe | https://github.com/white01236/geotoolbox | 14 个遥感/CV 算子、C++ 性能内核、自然语言流水线编排 |
 
 ## 更新线上网站
 
