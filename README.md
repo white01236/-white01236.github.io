@@ -33,11 +33,11 @@ python -m http.server 8000
 
 三个项目均为在研原型，已分别开源为独立仓库，并与本主页双向关联（主页卡片 / 项目联动区 / 页脚 ↔ 各仓库 README 顶部导航与工作台页脚）：
 
-| 项目 | 仓库 | 本地启动 | 说明 |
-| --- | --- | --- | --- |
-| 编程学习平台 CodeLoom | https://github.com/white01236/codeloom | `python server.py`（默认 8000） | 10 道分阶题库、三语言在线判题、渐进提示、错题本 |
-| 个人知识库智能体 GeoKB | https://github.com/white01236/geokb | `python server.py`（默认 8019） | Markdown/TXT/PDF 导入、混合检索、引用溯源问答、遥感影像 CV 分析、综述草稿 |
-| 工具箱与编排智能体 GeoPipe | https://github.com/white01236/geotoolbox | `python server.py`（默认 8020） | 14 个遥感/CV 算子、C++17 性能内核、自然语言流水线编排、CLI |
+| 项目 | 在线体验 | 仓库 | 本地启动 | 说明 |
+| --- | --- | --- | --- | --- |
+| 编程学习平台 CodeLoom | https://codeloom-learn.app.workbuddy.host/?sharecode=H3UHFJ77XE | https://github.com/white01236/codeloom | `python server.py`（默认 8000） | 10 道分阶题库、三语言在线判题、渐进提示、错题本 |
+| 个人知识库智能体 GeoKB | https://geokb-agent.app.workbuddy.host/?sharecode=CPXKEW2ATY | https://github.com/white01236/geokb | `python server.py`（默认 8019） | Markdown/TXT/PDF 导入、混合检索、引用溯源问答、遥感影像 CV 分析、综述草稿 |
+| 工具箱与编排智能体 GeoPipe | https://geopipe-toolbox.app.workbuddy.host/?sharecode=M4HNK2TNBN | https://github.com/white01236/geotoolbox | `python server.py`（默认 8020） | 14 个遥感/CV 算子、C++17 性能内核、自然语言流水线编排、CLI |
 
 三者构成「学算法 → 沉淀知识 → 编排工具」的闭环：CodeLoom 练遥感/CV 基础算法，GeoKB 管理文献与实验知识并做溯源问答，GeoPipe 把影像处理算子封装为可编排流水线。每个仓库的 README 顶部均有「← 返回个人主页」入口，工作台页脚也可互相跳转。
 
