@@ -123,17 +123,19 @@
     var closeBtn = modal.querySelector('.modal-close');
     if (closeBtn) closeBtn.focus();
   }
-  function closeModals() {
+  function closeModals(restoreFocus) {
     modals.forEach(function (m) { m.hidden = true; });
     document.body.style.overflow = '';
-    if (lastFocused && lastFocused.focus) lastFocused.focus();
+    if (restoreFocus !== false && lastFocused && lastFocused.focus) lastFocused.focus();
   }
   detailButtons.forEach(function (btn) {
     btn.addEventListener('click', function () { openModal(btn.getAttribute('data-project')); });
   });
   modals.forEach(function (modal) {
     modal.querySelectorAll('[data-close]').forEach(function (el) {
-      el.addEventListener('click', closeModals);
+      el.addEventListener('click', function () {
+        closeModals(!el.getAttribute('href'));
+      });
     });
   });
   document.addEventListener('keydown', function (e) {

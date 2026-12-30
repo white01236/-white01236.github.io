@@ -324,8 +324,53 @@ svg { display: block; }
   .modal-panel { padding: 28px 20px; }
 }
 
+/* Project ecosystem */
+.ecosystem {
+  margin-top: 34px;
+  padding: 28px 30px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: linear-gradient(135deg, var(--surface), var(--bg-alt));
+}
+.ecosystem-head h3 { font-size: 20px; margin: 6px 0 6px; letter-spacing: -0.02em; }
+.ecosystem-head p { font-size: 14px; color: var(--text-muted); max-width: 68ch; }
+.ecosystem-flow {
+  display: flex; align-items: stretch; gap: 12px; margin-top: 22px;
+}
+.eco-node {
+  flex: 1 1 0; min-width: 0;
+  display: flex; flex-direction: column; gap: 6px;
+  padding: 16px 18px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+.eco-node:hover { transform: translateY(-2px); border-color: var(--accent); }
+.eco-step { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: var(--accent-3); }
+.eco-node strong { font-size: 16px; letter-spacing: -0.01em; }
+.eco-node > span:last-child { font-size: 12.5px; color: var(--text-muted); line-height: 1.55; }
+.eco-arrow {
+  display: grid; place-items: center;
+  flex: 0 0 28px;
+  font-size: 20px; color: var(--accent);
+}
+@media (max-width: 860px) {
+  .ecosystem-flow { flex-direction: column; }
+  .eco-arrow { flex: none; transform: rotate(90deg); height: 12px; }
+}
+
 /* Footer */
 .site-footer { border-top: 1px solid var(--border); padding: 26px 0; }
+.footer-projects {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 10px 20px;
+  padding-bottom: 18px; margin-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+}
+.footer-projects-label { font-weight: 700; color: var(--text); }
+.footer-projects a { color: var(--text-muted); transition: color 0.2s ease; }
+.footer-projects a:hover { color: var(--accent); }
 .footer-inner { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 13px; color: var(--text-muted); }
 .footer-inner a:hover { color: var(--accent); }
 

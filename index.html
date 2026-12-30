@@ -156,9 +156,9 @@
       <div class="container">
         <div class="section-head section-head-row reveal">
           <div>
-            <span class="section-kicker">03 / 项目规划</span>
+            <span class="section-kicker">03 / 项目作品</span>
             <h2>正在从零构建的三个项目</h2>
-            <p class="section-sub">以下为在研 / 规划中的项目方案，点击卡片可查看功能设计、技术选型与实施路线。</p>
+            <p class="section-sub">三个项目均已开源并可在本地运行；点击卡片查看详情，或通过 GitHub 仓库查看源码与 README。</p>
           </div>
           <div class="filter-bar" role="group" aria-label="项目筛选">
             <button class="filter-btn is-active" type="button" data-filter="all">全部</button>
@@ -174,9 +174,10 @@
             <div class="project-body">
               <div class="project-meta"><span>Project 01</span><span>C++ · Python · Java · Web</span></div>
               <h3>编程学习平台</h3>
-              <p>面向 C++ / Python / Java 的交互式刷题与在线判题平台，带分阶学习路径、沙箱评测与智能答疑提示，并加入遥感数据处理实战题。</p>
+              <p>面向 C++ / Python / Java 的交互式刷题与在线判题平台，10 道分阶题库含 NDVI、NDWI、直方图等遥感实战题，支持浮点容差判题、渐进提示与错题本。</p>
               <div class="project-links">
                 <a href="https://github.com/white01236/codeloom" target="_blank" rel="noopener">GitHub 源码 ↗</a>
+                <a href="https://github.com/white01236/codeloom#readme" target="_blank" rel="noopener">运行说明 ↗</a>
                 <button class="project-detail-btn" type="button" data-project="codeloom">查看方案详情 →</button>
               </div>
             </div>
@@ -187,9 +188,10 @@
             <div class="project-body">
               <div class="project-meta"><span>Project 02</span><span>Python · CV · RAG</span></div>
               <h3>个人知识库智能体</h3>
-              <p>围绕遥感与计算机视觉文献、笔记和实验结果搭建的本地知识库智能体：混合检索、引用溯源问答，并能结合 CV 模型解读遥感影像。</p>
+              <p>围绕遥感与 CV 文献、笔记的本地知识库智能体：Markdown / TXT / 文本型 PDF 导入、BM25 + 字符 n-gram 混合检索、引用溯源问答与影像 CV 分析。</p>
               <div class="project-links">
                 <a href="https://github.com/white01236/geokb" target="_blank" rel="noopener">GitHub 源码 ↗</a>
+                <a href="https://github.com/white01236/geokb#readme" target="_blank" rel="noopener">运行说明 ↗</a>
                 <button class="project-detail-btn" type="button" data-project="geokb">查看方案详情 →</button>
               </div>
             </div>
@@ -200,13 +202,41 @@
             <div class="project-body">
               <div class="project-meta"><span>Project 03</span><span>Python · C++ · Agent</span></div>
               <h3>小型工具箱与智能体</h3>
-              <p>把遥感影像预处理、波段指数计算、图像增强与目标检测封装为可调用工具，由智能体理解自然语言需求并自动编排执行。</p>
+              <p>14 个遥感 / CV 算子与 C++17 性能内核（14/14 覆盖），由智能体理解自然语言并自动编排多步流水线，附带 CLI 与 NumPy/C++ 性能基准。</p>
               <div class="project-links">
                 <a href="https://github.com/white01236/geotoolbox" target="_blank" rel="noopener">GitHub 源码 ↗</a>
+                <a href="https://github.com/white01236/geotoolbox#readme" target="_blank" rel="noopener">运行说明 ↗</a>
                 <button class="project-detail-btn" type="button" data-project="toolkit">查看方案详情 →</button>
               </div>
             </div>
           </article>
+        </div>
+
+        <div class="ecosystem reveal" id="ecosystem">
+          <div class="ecosystem-head">
+            <span class="section-kicker">三个项目，一条主线</span>
+            <h3>遥感 × CV × 智能体的闭环</h3>
+            <p>从算法练习到知识沉淀，再到工具自动编排：三个仓库各自独立可运行，又围绕同一方向逐层递进。</p>
+          </div>
+          <div class="ecosystem-flow">
+            <a class="eco-node" href="https://github.com/white01236/codeloom" target="_blank" rel="noopener">
+              <span class="eco-step">01 · 学</span>
+              <strong>CodeLoom</strong>
+              <span>10 道分阶题库 · 三语言在线判题 · 渐进提示与错题本</span>
+            </a>
+            <span class="eco-arrow" aria-hidden="true">→</span>
+            <a class="eco-node" href="https://github.com/white01236/geokb" target="_blank" rel="noopener">
+              <span class="eco-step">02 · 查</span>
+              <strong>GeoKB</strong>
+              <span>文献与笔记导入 · 混合检索 · 引用溯源问答与影像分析</span>
+            </a>
+            <span class="eco-arrow" aria-hidden="true">→</span>
+            <a class="eco-node" href="https://github.com/white01236/geotoolbox" target="_blank" rel="noopener">
+              <span class="eco-step">03 · 做</span>
+              <strong>GeoPipe</strong>
+              <span>14 个遥感/CV 算子 · C++ 内核 · 自然语言流水线编排</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>
@@ -262,9 +292,17 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <span>© <span id="year">2026</span> white01236 · 思考，行动和改变 · 用 GitHub Pages 构建</span>
-      <a href="#top">回到顶部 ↑</a>
+    <div class="container">
+      <div class="footer-projects" aria-label="项目快捷入口">
+        <span class="footer-projects-label">项目矩阵</span>
+        <a href="https://github.com/white01236/codeloom" target="_blank" rel="noopener">CodeLoom · 编程学习平台</a>
+        <a href="https://github.com/white01236/geokb" target="_blank" rel="noopener">GeoKB · 知识库智能体</a>
+        <a href="https://github.com/white01236/geotoolbox" target="_blank" rel="noopener">GeoPipe · 工具箱与编排</a>
+      </div>
+      <div class="footer-inner">
+        <span>© <span id="year">2026</span> white01236 · 思考，行动和改变 · 用 GitHub Pages 构建</span>
+        <a href="#top">回到顶部 ↑</a>
+      </div>
     </div>
   </footer>
 
@@ -273,25 +311,25 @@
     <div class="modal-backdrop" data-close></div>
     <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="title-codeloom">
       <button class="modal-close" type="button" data-close aria-label="关闭">×</button>
-      <span class="section-kicker">Project 01 · 规划中</span>
-      <h3 id="title-codeloom">编程学习平台</h3>
-      <p class="modal-lead">为 C++ / Python / Java 学习者提供「学—练—测—反馈」闭环的在线练习平台，并把遥感算法题作为特色题库。</p>
-      <h4>核心功能</h4>
+      <span class="section-kicker">Project 01 · 在研 · 骨架已开源</span>
+      <h3 id="title-codeloom">编程学习平台 · CodeLoom</h3>
+      <p class="modal-lead">为 C++ / Python / Java 学习者提供「学—练—测—反馈」闭环的在线练习平台，并以遥感数据处理算法为特色题库。</p>
+      <h4>已落地功能</h4>
       <ul class="modal-list">
-        <li><strong>分阶学习路径</strong>：语法基础 → 数据结构与算法 → 工程实践 → 遥感数据处理实战</li>
-        <li><strong>在线编辑与沙箱判题</strong>：支持 C++ / Python / Java 代码提交、编译运行、时间与内存限制</li>
-        <li><strong>即时反馈与错题本</strong>：展示测试用例差异、记录薄弱知识点并生成复习清单</li>
-        <li><strong>智能答疑提示</strong>：基于题解与常见错误给出渐进式提示，引导独立思考而非直接给答案</li>
+        <li><strong>分阶题库</strong>：10 道题覆盖语法、算法与遥感实战（NDVI、NDWI、直方图峰值、变化掩膜外接矩形），带难度标签</li>
+        <li><strong>在线判题</strong>：Python / Java / C++ 编译执行、超时控制、隐藏用例、浮点容差与输出归一化，clang++ 后备</li>
+        <li><strong>学习闭环</strong>：渐进提示、思路参考、代码草稿、错题本、提交记录与通过率统计</li>
+        <li><strong>零依赖服务</strong>：Python 标准库 HTTP 服务与原生前端工作台，开箱即跑，15 项单元测试</li>
       </ul>
       <h4>技术选型</h4>
-      <ul class="tag-list modal-tags"><li>Python · FastAPI</li><li>Java 判题服务</li><li>C++ 评测沙箱</li><li>Docker 隔离</li><li>React</li><li>PostgreSQL</li></ul>
-      <h4>实施路线</h4>
+      <ul class="tag-list modal-tags"><li>Python 标准库 http.server</li><li>subprocess 编译执行</li><li>JSON 持久化</li><li>原生 HTML / CSS / JS</li><li>unittest</li></ul>
+      <h4>下一步</h4>
       <ol class="modal-list modal-steps">
-        <li>先做单语言（Python）题库 + 本地判题闭环</li>
-        <li>扩展 C++ / Java 沙箱与用例管理后台</li>
-        <li>接入学习进度可视化与提示式答疑助手</li>
+        <li>容器沙箱隔离与资源限额，提升判题安全性</li>
+        <li>用例管理后台与学习进度可视化</li>
+        <li>接入提示式答疑助手，与 GeoKB 知识库联动</li>
       </ol>
-      <div class="project-links"><a href="https://github.com/white01236/codeloom" target="_blank" rel="noopener">GitHub 源码与运行说明 ↗</a></div>
+      <div class="project-links"><a href="https://github.com/white01236/codeloom" target="_blank" rel="noopener">GitHub 源码与运行说明 ↗</a><a href="#ecosystem" data-close>查看项目联动 ↓</a></div>
     </div>
   </div>
 
@@ -299,25 +337,25 @@
     <div class="modal-backdrop" data-close></div>
     <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="title-geokb">
       <button class="modal-close" type="button" data-close aria-label="关闭">×</button>
-      <span class="section-kicker">Project 02 · 在研</span>
-      <h3 id="title-geokb">个人知识库智能体（遥感 × CV）</h3>
+      <span class="section-kicker">Project 02 · 在研 · 骨架已开源</span>
+      <h3 id="title-geokb">个人知识库智能体 · GeoKB（遥感 × CV）</h3>
       <p class="modal-lead">面向遥感科学与技术方向的个人文献与实验知识库，把论文、笔记和影像实验结果变成可问答、可溯源、可复用的知识资产。</p>
-      <h4>核心功能</h4>
+      <h4>已落地功能</h4>
       <ul class="modal-list">
-        <li><strong>多源资料入库</strong>：PDF 论文、Markdown 笔记、实验记录与影像元数据解析切分</li>
-        <li><strong>混合检索与引用溯源</strong>：关键词 + 向量检索结合，回答标注原文出处与页码</li>
-        <li><strong>CV 视觉问答</strong>：结合目标检测 / 分割模型，对遥感影像内容做描述与问答</li>
-        <li><strong>综述与摘要生成</strong>：按主题聚合文献，辅助输出综述草稿与实验对比表</li>
+        <li><strong>多源资料入库</strong>：Markdown / TXT / 文本型 PDF 纯标准库解析导入，自动切分并记录来源与章节</li>
+        <li><strong>混合检索与引用溯源</strong>：BM25 + 字符 n-gram 向量 + RRF 融合，回答逐条标注出处，无依据时明确拒答</li>
+        <li><strong>遥感影像 CV 问答</strong>：PNG / PGM / PPM 编解码，支持统计、直方图、Sobel 边缘、连通域、NDVI 与两期变化检测</li>
+        <li><strong>综述草稿与扩展接口</strong>：按主题聚合引用生成综述草稿，可选 OpenAI 兼容 LLM 接口，失败自动降级离线抽取</li>
       </ul>
       <h4>技术选型</h4>
-      <ul class="tag-list modal-tags"><li>Python</li><li>OpenCV / PyTorch</li><li>RAG 检索增强</li><li>向量数据库</li><li>FastAPI</li><li>本地优先部署</li></ul>
-      <h4>实施路线</h4>
+      <ul class="tag-list modal-tags"><li>Python 标准库</li><li>BM25 + n-gram 向量</li><li>RRF 混合检索</li><li>自研 PNG / PGM / PPM 编解码</li><li>可选 NumPy / OpenCV</li><li>本地优先</li></ul>
+      <h4>下一步</h4>
       <ol class="modal-list modal-steps">
-        <li>搭建笔记与 PDF 的切分、向量化与基础问答</li>
-        <li>加入引用溯源与混合检索，降低幻觉</li>
-        <li>接入遥感影像 CV 模型，实现图文联合检索与问答</li>
+        <li>扫描版 PDF 的 OCR 与公式 / 表格结构化解析</li>
+        <li>向量索引持久化与图文联合检索</li>
+        <li>接入 GeoPipe 算子，让问答结果直接驱动影像处理</li>
       </ol>
-      <div class="project-links"><a href="https://github.com/white01236/geokb" target="_blank" rel="noopener">GitHub 源码与运行说明 ↗</a></div>
+      <div class="project-links"><a href="https://github.com/white01236/geokb" target="_blank" rel="noopener">GitHub 源码与运行说明 ↗</a><a href="#ecosystem" data-close>查看项目联动 ↓</a></div>
     </div>
   </div>
 
@@ -325,25 +363,25 @@
     <div class="modal-backdrop" data-close></div>
     <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="title-toolkit">
       <button class="modal-close" type="button" data-close aria-label="关闭">×</button>
-      <span class="section-kicker">Project 03 · 在研</span>
-      <h3 id="title-toolkit">小型工具箱与工具编排智能体</h3>
-      <p class="modal-lead">把日常遥感影像与文件格式处理做成一组可组合的小工具，由智能体理解自然语言指令，自动选工具、填参数、串流程。</p>
-      <h4>工具集设计</h4>
+      <span class="section-kicker">Project 03 · 在研 · 骨架已开源</span>
+      <h3 id="title-toolkit">小型工具箱与编排智能体 · GeoPipe</h3>
+      <p class="modal-lead">把日常遥感影像处理做成一组可组合的算子，由智能体理解自然语言指令，自动选工具、填参数、串流程。</p>
+      <h4>已落地功能</h4>
       <ul class="modal-list">
-        <li><strong>遥感影像工具</strong>：格式转换、投影变换、波段组合、NDVI / NDWI 指数计算</li>
-        <li><strong>CV 图像工具</strong>：去噪增强、边缘提取、目标检测与结果可视化</li>
-        <li><strong>效率工具</strong>：批量重命名、目录归档、常用代码片段与命令行封装</li>
-        <li><strong>智能体编排</strong>：自然语言 → 意图识别 → 工具选择与参数规划 → 执行与结果报告</li>
+        <li><strong>14 个遥感 / CV 算子</strong>：对比度拉伸、伽马、均衡化、平滑、锐化、Sobel、Otsu、形态学、连通域、NDVI、NDWI、假彩色、变化检测、统计</li>
+        <li><strong>C++17 性能内核</strong>：MSVC / g++ / clang++ 自动发现与编译，ctypes 调用，14/14 算子覆盖，数值一致性校验与性能基准</li>
+        <li><strong>智能编排</strong>：自然语言规则规划、箭头 DSL、手动工具序列与可选 LLM JSON 计划，多步流水线自动流转并输出调用轨迹</li>
+        <li><strong>双入口</strong>：Web 工作台 + `cli.py`（tools / plan / run / bench），附带 6 张合成遥感示例影像</li>
       </ul>
       <h4>技术选型</h4>
-      <ul class="tag-list modal-tags"><li>Python · OpenCV / GDAL</li><li>C++ 计算密集算子</li><li>Java CLI 封装</li><li>Tool Calling</li><li>FastAPI</li></ul>
-      <h4>实施路线</h4>
+      <ul class="tag-list modal-tags"><li>Python 标准库 HTTP 服务</li><li>NumPy</li><li>C++17 / ctypes</li><li>contextvars 后端切换</li><li>CLI + Web 工作台</li><li>unittest</li></ul>
+      <h4>下一步</h4>
       <ol class="modal-list modal-steps">
-        <li>实现 5–8 个稳定、可单测的命令行工具</li>
-        <li>统一工具描述与调用接口，接入智能体路由</li>
-        <li>补充批处理流水线、日志与结果可视化面板</li>
+        <li>GDAL / GeoTIFF 读写与投影变换支持</li>
+        <li>SIMD 指令集优化与多进程批处理</li>
+        <li>与 GeoKB 联动，按知识库结论自动推荐处理流水线</li>
       </ol>
-      <div class="project-links"><a href="https://github.com/white01236/geotoolbox" target="_blank" rel="noopener">GitHub 源码与运行说明 ↗</a></div>
+      <div class="project-links"><a href="https://github.com/white01236/geotoolbox" target="_blank" rel="noopener">GitHub 源码与运行说明 ↗</a><a href="#ecosystem" data-close>查看项目联动 ↓</a></div>
     </div>
   </div>
 
