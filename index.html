@@ -175,7 +175,7 @@
             <div class="project-body">
               <div class="project-meta"><span>Project 01</span><span>C++ · Python · Java · Web</span></div>
               <h3>编程学习平台</h3>
-              <p>面向 C++ / Python / Java 的交互式刷题与在线判题平台，10 道分阶题库含 NDVI、NDWI、直方图等遥感实战题，支持浮点容差判题、渐进提示与错题本。</p>
+              <p>面向 C++ / Python / Java 的交互式刷题与在线判题平台，58 道分阶题库含 NDVI、NDWI、直方图等遥感实战题与大厂面试高频题，支持浮点容差判题、渐进提示、错题本，并配套 16 章 Python / C++ 双语知识点手册。</p>
               <div class="project-links">
                 <a class="live-link" href="https://codeloom-learn.app.workbuddy.host/?sharecode=H3UHFJ77XE" target="_blank" rel="noopener" title="打开 CodeLoom 在线版：https://codeloom-learn.app.workbuddy.host/?sharecode=H3UHFJ77XE">codeloom-learn.app.workbuddy.host ↗</a>
                 <a href="https://white01236.github.io/codeloom/" target="_blank" rel="noopener">GitHub 网站 ↗</a>
@@ -244,7 +244,7 @@
             <a class="eco-node" href="https://github.com/white01236/codeloom" target="_blank" rel="noopener">
               <span class="eco-step">01 · 学</span>
               <strong>CodeLoom</strong>
-              <span>10 道分阶题库 · 三语言在线判题 · 渐进提示与错题本</span>
+              <span>58 道分阶题库 · 16 章知识点手册 · 三语言在线判题与错题本</span>
             </a>
             <a class="eco-node" href="https://github.com/white01236/geokb" target="_blank" rel="noopener">
               <span class="eco-step">02 · 查</span>
@@ -342,10 +342,11 @@
       <p class="modal-lead">为 C++ / Python / Java 学习者提供「学—练—测—反馈」闭环的在线练习平台，并以遥感数据处理算法为特色题库。</p>
       <h4>已落地功能</h4>
       <ul class="modal-list">
-        <li><strong>分阶题库</strong>：10 道题覆盖语法、算法与遥感实战（NDVI、NDWI、直方图峰值、变化掩膜外接矩形），带难度标签</li>
-        <li><strong>在线判题</strong>：Python / Java / C++ 编译执行、超时控制、隐藏用例、浮点容差与输出归一化，clang++ 后备</li>
-        <li><strong>学习闭环</strong>：渐进提示、思路参考、代码草稿、错题本、提交记录与通过率统计</li>
-        <li><strong>零依赖服务</strong>：Python 标准库 HTTP 服务与原生前端工作台，开箱即跑，15 项单元测试</li>
+        <li><strong>分阶题库</strong>：58 道题、10 类分阶，覆盖语法基础、数据结构与经典算法、大厂面试高频与遥感实战（NDVI、NDWI、直方图峰值、变化掩膜外接矩形），每题配三语言模板、全量用例、渐进提示与分步题解</li>
+        <li><strong>知识点手册</strong>：16 章按「先数据结构再算法」组织（预备篇 / 数据结构篇 / 算法篇 / 进阶篇 / 冲刺篇），每章含考点清单、常用 API 速查（附复杂度讲解）、Python 与 C++ 双语示例和易错点</li>
+        <li><strong>在线判题</strong>：Python / Java / C++ 编译执行、超时控制、全量用例可见、浮点容差与输出归一化，clang++ 后备</li>
+        <li><strong>学习闭环</strong>：思路参考、代码草稿、错题本、提交记录与通过率统计</li>
+        <li><strong>零依赖服务</strong>：Python 标准库 HTTP 服务与原生前端工作台，开箱即跑，25 项单元测试与 237 项判题用例全过</li>
       </ul>
       <h4>技术选型</h4>
       <ul class="tag-list modal-tags"><li>Python 标准库 http.server</li><li>subprocess 编译执行</li><li>JSON 持久化</li><li>原生 HTML / CSS / JS</li><li>unittest</li></ul>
@@ -368,7 +369,7 @@
       <p class="modal-lead">面向遥感科学与技术方向的个人文献与实验知识库，把论文、笔记和影像实验结果变成可问答、可溯源、可复用的知识资产。</p>
       <h4>已落地功能</h4>
       <ul class="modal-list">
-        <li><strong>多源资料入库</strong>：Markdown / TXT / 文本型 PDF 纯标准库解析导入，自动切分并记录来源与章节</li>
+        <li><strong>多源资料入库</strong>：Markdown / TXT / 文本型 PDF 纯标准库解析导入，自动切分并记录来源与章节，同内容重复导入按 sha1 指纹自动去重</li>
         <li><strong>混合检索与引用溯源</strong>：BM25 + 字符 n-gram 向量 + RRF 融合，回答逐条标注出处，无依据时明确拒答</li>
         <li><strong>遥感影像 CV 问答</strong>：PNG / PGM / PPM 编解码，支持统计、直方图、Sobel 边缘、连通域、NDVI 与两期变化检测</li>
         <li><strong>综述草稿与扩展接口</strong>：按主题聚合引用生成综述草稿，可选 OpenAI 兼容 LLM 接口，失败自动降级离线抽取</li>
@@ -395,7 +396,7 @@
       <h4>已落地功能</h4>
       <ul class="modal-list">
         <li><strong>14 个遥感 / CV 算子</strong>：对比度拉伸、伽马、均衡化、平滑、锐化、Sobel、Otsu、形态学、连通域、NDVI、NDWI、假彩色、变化检测、统计</li>
-        <li><strong>C++17 性能内核</strong>：MSVC / g++ / clang++ 自动发现与编译，ctypes 调用，14/14 算子覆盖，数值一致性校验与性能基准</li>
+        <li><strong>C++17 性能内核</strong>：MSVC / g++ / clang++ 自动发现与编译，ctypes 调用，14/14 算子覆盖，数值一致性校验与性能基准（全部算子快于 NumPy 基线，最高约 30 倍）</li>
         <li><strong>智能编排</strong>：自然语言规则规划、箭头 DSL、手动工具序列与可选 LLM JSON 计划，多步流水线自动流转并输出调用轨迹</li>
         <li><strong>双入口</strong>：Web 工作台 + `cli.py`（tools / plan / run / bench），附带 6 张合成遥感示例影像</li>
       </ul>
